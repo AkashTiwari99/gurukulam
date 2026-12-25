@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gurukulam — A serene digital sanctuary preserving the Valmiki Ramayana (646 Sargas), Shlok Mala audio recitations, Vedic philosophy, and Sanskrit typing tools.">
     <title>Gurukulam | Reviving Ancient Wisdom</title>
     <link rel="icon" href="images/favicon.ico" type="image/x-icon">
     <!-- Anti-FOUC Pre-Hydration Theming Script -->
@@ -11,12 +12,12 @@
     (function(){try{var s=localStorage.getItem("theme");var m=(s==="light"||s==="dark"||s==="system")?s:"system";var d=m==="dark"||(m==="system"&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches);var t=d?"dark":"light";var el=document.documentElement;el.setAttribute("data-theme",t);el.setAttribute("data-theme-mode",m);el.style.colorScheme=t;}catch(e){try{var d=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;var t=d?"dark":"light";var el=document.documentElement;el.setAttribute("data-theme",t);el.setAttribute("data-theme-mode","system");el.style.colorScheme=t;}catch(_){}}})();
     </script>
 
-    
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&family=Poppins:wght@400;500;600;700&family=Tiro+Devanagari+Sanskrit&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="styles/global.css">
+    <link rel="stylesheet" href="styles/global.css">
+    <link rel="stylesheet" href="styles/editorial-v2.css">
     <link rel="stylesheet" href="styles/home.css">
     <link rel="stylesheet" href="styles/responsive-improvements.css">
 </head>
@@ -27,7 +28,6 @@
     <!-- Header -->
     <header class="header">
         <div class="container header-container">
-            <!-- Logo -->
             <a href="index.html" class="logo" aria-label="Gurukulam Home">
                 <div class="logo-circle">
                     <span>GURU</span>
@@ -38,10 +38,9 @@
                 </div>
             </a>
 
-            <!-- Navigation -->
             <nav class="navbar" id="navbar" aria-label="Main navigation">
                 <button type="button" class="navbar-close" aria-label="Close menu">
-                    <svg class="site-icon" aria-hidden="true" viewBox="0 0 24 24" width="1em" height="1em" style="fill:none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                    <svg class="site-icon" aria-hidden="true" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
                 </button>
                 <ul class="nav-list">
                     <li><a href="index.html" class="current-page" aria-current="page">Home</a></li>
@@ -53,7 +52,7 @@
                     <li class="has-dropdown">
                         <button type="button" aria-haspopup="true" aria-expanded="false" aria-controls="about-dropdown">
                             About
-                            <svg class="site-icon" aria-hidden="true" viewBox="0 0 24 24" width="1em" height="1em" style="fill:none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                            <svg class="site-icon" aria-hidden="true" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
                         </button>
                         <div id="about-dropdown" class="dropdown-content" role="menu">
                             <a href="about.html" role="menuitem">About Us</a>
@@ -65,7 +64,6 @@
                 </ul>
             </nav>
 
-            <!-- Header Controls (Theme Switcher + Hamburger) -->
             <div class="header-right-controls">
                 <div class="theme-switcher" role="group" aria-label="Theme selection">
                     <button type="button" class="theme-btn" data-theme-val="system" aria-label="System theme" aria-pressed="false" title="System theme">
@@ -97,7 +95,6 @@
                         <span class="theme-btn-text">Dark</span>
                     </button>
                 </div>
-                <!-- Hamburger Menu for Mobile -->
                 <button type="button" class="hamburger" aria-label="Toggle menu" aria-expanded="false">
                     <span></span>
                     <span></span>
@@ -108,129 +105,164 @@
     </header>
 
     <main id="main-content">
-        <!-- Hero Section -->
-        <section class="hero">
-            <div class="overlay"></div>
-            <div class="container hero-container">
+        <!-- V2 Split Editorial Hero -->
+        <section class="hero" aria-label="Introduction">
+            <div class="hero-left">
                 <div class="hero-content">
-                    <h1 class="hero-title">Ancient Wisdom for Modern Times</h1>
-                    <p class="hero-subtitle">Uncover the eternal teachings of the Vedas, Ramayana, and Yoga, offering
-                        guidance for today's challenges.</p>
+                    <span class="eyebrow-rule">Sanatan Dharma Digital Sanctuary · Est. Open Access</span>
+                    <h1 class="hero-title">Ancient Wisdom, Composed for Modern Stillness.</h1>
+                    <p class="hero-subtitle">A quiet, scholarly home for the Valmiki Ramayana, curated Vedic audio recitations, and authentic Devanagari study tools — free from clutter and paywalls.</p>
                     <div class="hero-buttons">
-                        <a href="programs.html" class="btn btn-primary">Explore Programs</a>
+                        <a href="Books/book_link/Bala_Srga.html" class="v2-btn v2-btn-ink">
+                            Begin Reading Ramayana
+                            <svg class="site-icon" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                        </a>
+                        <a href="programs.html" class="v2-link">
+                            Explore Curriculum
+                            <svg class="site-icon" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                        </a>
                     </div>
+                </div>
+                <div class="hero-stats" aria-label="Library overview">
+                    <div class="hero-stat">
+                        <span class="hero-stat-num">646</span>
+                        <span class="hero-stat-label">Ramayana Sargas</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-num">120+</span>
+                        <span class="hero-stat-label">Audio Shlokas</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-num">7</span>
+                        <span class="hero-stat-label">Sacred Kandas</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-media">
+                <img
+                    src="images/fire_2_opt.webp"
+                    srcset="images/fire_2_opt-480.webp 480w, images/fire_2_opt.webp 1000w"
+                    sizes="(max-width: 1024px) 100vw, 48vw"
+                    alt="Sacred glowing Yajna fire illuminated against a dark night sky"
+                    width="1000"
+                    height="991"
+                    fetchpriority="high">
+                <div class="hero-media-scrim" aria-hidden="true"></div>
+                <div class="hero-verse">
+                    <span class="hero-verse-eyebrow">Mangala Shloka · Bala Kanda</span>
+                    <p class="hero-verse-text" lang="sa">कूजन्तं रामरामेति मधुरं मधुराक्षरम् ।<br>आरुह्य कविताशाखां वन्दे वाल्मीकिकोकिलम् ॥</p>
+                    <p class="hero-verse-trans">“I bow to Sage Valmiki, singing Rama’s sweet syllables from the branch of poetry.”</p>
                 </div>
             </div>
         </section>
 
-        <!-- Featured Content -->
-        <section class="features">
-            <div class="container">
-                <div class="section-header">
-                    <h2>Our Core Teachings</h2>
-                    <p>Bridging ancient knowledge with contemporary challenges</p>
+        <!-- Philosophy Split Band -->
+        <section class="philosophy-band">
+            <div class="philosophy-grid">
+                <div class="philosophy-photo">
+                    <img
+                        src="images/vision_of_education.webp"
+                        alt="Two young Gurukul learners meditating calmly outdoors against sunlit hills"
+                        width="768"
+                        height="576"
+                        loading="lazy">
                 </div>
-                <div class="card-container">
-                    <div class="card">
-                        <div class="card-image">
-                            <img src="images/card4.jpg" alt="Vedic Wisdom" width="257" height="196" loading="lazy">
-                            <div class="card-badge">Featured</div>
-                        </div>
-                        <div class="card-content">
-                            <h3>Vedic Wisdom</h3>
-                            <p>Explore the ancient scriptures and their practical applications in modern life. Our courses
-                                delve into the philosophical depths of Vedic knowledge.</p>
-                            <a href="Books/book_link/Vedic Wisdom.html" class="btn-link">
-                                Learn More
-                                <svg class="site-icon" aria-hidden="true" viewBox="0 0 24 24" width="1em" height="1em" style="fill:none;margin-left:0.4em" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="card">
-                        <div class="card-image">
-                            <img src="images/card3.jpg" alt="Gurukul System" width="310" height="162" loading="lazy">
-                        </div>
-                        <div class="card-content">
-                            <h3>Gurukul System</h3>
-                            <p>Experience the traditional residential education model that fosters holistic development
-                                through mentor-disciple relationships in a natural environment.</p>
-                            <a href="about.html" class="btn-link">
-                                Discover
-                                <svg class="site-icon" aria-hidden="true" viewBox="0 0 24 24" width="1em" height="1em" style="fill:none;margin-left:0.4em" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="card">
-                        <div class="card-image">
-                            <img src="images/card2.jpg" alt="Ramayana" width="216" height="234" loading="lazy">
-                        </div>
-                        <div class="card-content">
-                            <h3>Ramayana</h3>
-                            <p>Learn the timeless lessons from the epic Ramayana that offer insights into ethics,
-                                governance, relationships, and personal dharma.</p>
-                            <a href="books.html" class="btn-link">
-                                Read More
-                                <svg class="site-icon" aria-hidden="true" viewBox="0 0 24 24" width="1em" height="1em" style="fill:none;margin-left:0.4em" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Quote Section -->
-        <section class="quote-section">
-            <div class="container">
-                <div class="quote">
-                    <svg class="site-icon" aria-hidden="true" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" style="width:2.5rem;height:2.5rem;color:rgba(255,255,255,0.45);margin-bottom:1rem"><path d="M10 11H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h3a1 1 0 0 1 1 1v5c0 3.31-2.69 6-6 6v-2a4 4 0 0 0 4-4h2zm10 0h-4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h3a1 1 0 0 1 1 1v5c0 3.31-2.69 6-6 6v-2a4 4 0 0 0 4-4h2z"/></svg>
-                    <blockquote>
-                        The true teacher defends his pupils against his own personal influence.
+                <div class="philosophy-copy">
+                    <span class="eyebrow-rule">The Living Gurukul Tradition</span>
+                    <h2>Where Ancient Inquiry Meets Quiet Discipline</h2>
+                    <p>Gurukulam brings together timeless Vedic scholarship, daily contemplative practice, and open-access digital technology — inviting students, researchers, and families to learn directly from primary texts.</p>
+                    <blockquote class="pull-quote-bar">
+                        <span class="pull-quote-sk" lang="sa">॥ सा विद्या या विमुक्तये ॥</span>
+                        <span class="pull-quote-en">True knowledge is that which liberates the mind. — Vishnu Purana</span>
                     </blockquote>
-                    <cite>— Ancient Vedic Wisdom</cite>
+                    <a href="Sanatan Dharma_Vision & Mission.html" class="v2-link">
+                        Read Our Story &amp; Mission
+                        <svg class="site-icon" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                    </a>
                 </div>
             </div>
         </section>
 
-        <!-- Programs Preview -->
-        <section class="programs-preview">
-            <div class="container">
-                <div class="section-header">
-                    <h2>Featured Programs</h2>
-                    <p>Transform your understanding through our specialized courses</p>
+        <!-- Hairline Editorial Ledger: Featured Programs -->
+        <section class="programs-ledger-section">
+            <div class="programs-ledger-inner">
+                <div class="ledger-head">
+                    <div class="ledger-head-title">
+                        <span class="eyebrow-rule">Curriculum Index</span>
+                        <h2>Four Pathways of Study</h2>
+                    </div>
+                    <a href="programs.html" class="v2-btn v2-btn-outline">
+                        View All 6 Programs
+                        <svg class="site-icon" aria-hidden="true" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                    </a>
                 </div>
-                <div class="programs-grid">
-                    <div class="program-card">
-                        <div class="program-icon">
-                            <svg class="site-icon" aria-hidden="true" viewBox="0 0 24 24" width="1em" height="1em" style="fill:none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
-                        </div>
-                        <h3>Sanskrit Studies</h3>
-                        <p>Learn the ancient language that connects us to our roots.</p>
-                        <a href="Sanatan Dharma.html" class="btn-outline">Explore</a>
+
+                <div class="v2-ledger" role="list" aria-label="Featured pathways of study">
+                    <a href="keyboard/keyboard_01.html" class="v2-ledger-row" role="listitem">
+                        <span class="v2-ledger-num">01</span>
+                        <span class="v2-ledger-title">Sanskrit Studies</span>
+                        <span class="v2-ledger-desc">Foundational grammar, chanting cadence, Devanagari literacy, and live Vedic keyboard practice.</span>
+                        <span class="v2-ledger-meta">Language · Interactive</span>
+                        <span class="v2-ledger-arrow" aria-hidden="true">
+                            <svg class="site-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                        </span>
+                    </a>
+                    <a href="programs.html#yoga" class="v2-ledger-row" role="listitem">
+                        <span class="v2-ledger-num">02</span>
+                        <span class="v2-ledger-title">Yoga &amp; Meditation</span>
+                        <span class="v2-ledger-desc">Classical Hatha alignment, pranayama breathwork, and contemplative stillness rooted in Patanjali.</span>
+                        <span class="v2-ledger-meta">Practice · Daily Rhythm</span>
+                        <span class="v2-ledger-arrow" aria-hidden="true">
+                            <svg class="site-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                        </span>
+                    </a>
+                    <a href="Sanatan Dharma.html" class="v2-ledger-row" role="listitem">
+                        <span class="v2-ledger-num">03</span>
+                        <span class="v2-ledger-title">Vedic Philosophy</span>
+                        <span class="v2-ledger-desc">Structured reading circles on the Upanishads, Bhagavad Gita, and six classical Darshanas.</span>
+                        <span class="v2-ledger-meta">Inquiry · Open Seminar</span>
+                        <span class="v2-ledger-arrow" aria-hidden="true">
+                            <svg class="site-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                        </span>
+                    </a>
+                    <a href="programs.html#ayurveda" class="v2-ledger-row" role="listitem">
+                        <span class="v2-ledger-num">04</span>
+                        <span class="v2-ledger-title">Ayurvedic Living</span>
+                        <span class="v2-ledger-desc">Seasonal routines (Ritucharya), sattvic nutrition, and holistic balance aligned with nature.</span>
+                        <span class="v2-ledger-meta">Wellness · Foundational</span>
+                        <span class="v2-ledger-arrow" aria-hidden="true">
+                            <svg class="site-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Obsidian Ramayana Flagship Banner -->
+        <section class="ramayana-banner">
+            <div class="ramayana-banner-grid">
+                <div class="ramayana-banner-copy">
+                    <span class="eyebrow-rule on-dark">Flagship Digital Edition</span>
+                    <h2>The Valmiki Ramayana, Uninterrupted.</h2>
+                    <p>All 7 Kandas and 646 Sargas formatted for serene long-form reading — opening directly at Mangala Shloka with Light and Dark modes, chapter search, font scaling, and bookmarking.</p>
+                    <div class="ramayana-banner-actions">
+                        <a href="Books/book_link/Bala_Srga.html" class="v2-btn v2-btn-gold">
+                            Read Bala Kanda
+                            <svg class="site-icon" aria-hidden="true" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                        </a>
+                        <a href="Books/Shlok mala/shlok_mala_1.html" class="v2-btn v2-btn-ghost-dark">Listen to Shlok Mala</a>
                     </div>
-                    <div class="program-card featured">
-                        <div class="program-icon">
-                            <svg class="site-icon" aria-hidden="true" viewBox="0 0 24 24" width="1em" height="1em" style="fill:none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"/><path d="M12 9v5"/><path d="M8 14c1.5-1 2.5-2 4-2s2.5 1 4 2"/><path d="M5 19c2-2 4.5-3 7-3s5 1 7 3"/></svg>
-                        </div>
-                        <h3>Yoga & Meditation</h3>
-                        <p>Discover inner peace and physical harmony through ancient practices.</p>
-                        <a href="programs.html" class="btn-outline">Explore</a>
-                    </div>
-                    <div class="program-card">
-                        <div class="program-icon">
-                            <svg class="site-icon" aria-hidden="true" viewBox="0 0 24 24" width="1em" height="1em" style="fill:none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-2.5 3.5-3 6.5-3 9a3 3 0 0 0 6 0c0-2.5-.5-5.5-3-9z"/><path d="M12 15c-3.5-1-6.5-3.5-8-6 0 4.5 2.5 8 8 9 5.5-1 8-4.5 8-9-1.5 2.5-4.5 5-8 6z"/><path d="M5 20h14"/></svg>
-                        </div>
-                        <h3>Vedic Philosophy</h3>
-                        <p>Dive deep into the philosophical aspects of Vedic teachings.</p>
-                        <a href="programs.html" class="btn-outline">Explore</a>
-                    </div>
-                    <div class="program-card">
-                        <div class="program-icon">
-                            <svg class="site-icon" aria-hidden="true" viewBox="0 0 24 24" width="1em" height="1em" style="fill:none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
-                        </div>
-                        <h3>Ayurvedic Living</h3>
-                        <p>Learn holistic approaches to health and wellness.</p>
-                        <a href="programs.html" class="btn-outline">Explore</a>
-                    </div>
+                </div>
+                <div class="ramayana-banner-art">
+                    <img
+                        src="images/card6-1080.webp"
+                        srcset="images/card6-540.webp 540w, images/card6-1080.webp 1080w"
+                        sizes="(max-width: 1024px) 100vw, 52vw"
+                        alt="Lord Rama standing radiant against a golden sunrise with bow and arrows"
+                        width="1080"
+                        height="610"
+                        loading="lazy">
                 </div>
             </div>
         </section>
@@ -239,14 +271,13 @@
         <section class="testimonials">
             <div class="container">
                 <div class="section-header">
+                    <span class="eyebrow-rule">Voices from the Sangha</span>
                     <h2>Student Experiences</h2>
-                    <p>Hear from those who have walked the path</p>
                 </div>
                 <div class="testimonial-slider" id="testimonial-slider">
                     <div class="testimonial-slide active">
                         <div class="testimonial-content">
-                            <p>"The Vedic Studies program transformed my understanding of ancient texts and their
-                                application in modern life."</p>
+                            <p>“The Vedic Studies program transformed my understanding of ancient texts and their application in modern life.”</p>
                             <div class="testimonial-author">
                                 <img src="images/student 1.jpg" alt="Rahul Sharma" width="225" height="225" loading="lazy">
                                 <div class="author-info">
@@ -258,8 +289,7 @@
                     </div>
                     <div class="testimonial-slide">
                         <div class="testimonial-content">
-                            <p>"Learning Sanskrit opened a new world of understanding that no translation could ever
-                                provide."</p>
+                            <p>“Learning Sanskrit opened a new world of understanding that no translation could ever provide.”</p>
                             <div class="testimonial-author">
                                 <img src="images/student-2-120.webp" alt="Priya Patel" width="120" height="78" loading="lazy">
                                 <div class="author-info">
@@ -271,8 +301,7 @@
                     </div>
                     <div class="testimonial-slide">
                         <div class="testimonial-content">
-                            <p>"The Gurukul experience taught me discipline and mindfulness that I carry into every aspect
-                                of life."</p>
+                            <p>“The Gurukul experience taught me discipline and mindfulness that I carry into every aspect of life.”</p>
                             <div class="testimonial-author">
                                 <img src="images/student 3.jpg" alt="Amit Kumar" width="297" height="170" loading="lazy">
                                 <div class="author-info">
@@ -291,19 +320,18 @@
             </div>
         </section>
 
-        <!-- Newsletter -->
+        <!-- Sanskrit Invocation & Newsletter -->
         <section class="newsletter">
-            <div class="container">
-                <div class="newsletter-container">
-                    <div class="newsletter-content">
-                        <h2>Stay Connected</h2>
-                        <p>Subscribe to our newsletter for updates on courses, events, and wisdom teachings.</p>
-                    </div>
-                    <form class="newsletter-form">
-                        <input type="email" id="newsletter-email" name="email" placeholder="Your email address" aria-label="Your email address" required>
-                        <button type="submit" class="btn btn-primary">Subscribe</button>
-                    </form>
+            <div class="newsletter-container">
+                <p class="newsletter-invocation" lang="sa">॥ संगच्छध्वं संवदध्वं सं वो मनांसि जानताम् ॥</p>
+                <div class="newsletter-content">
+                    <h2>Join the scholarly circle preserving India’s classical heritage.</h2>
+                    <p>Receive updates on new scripture releases, essays, and Shlok Mala audio editions.</p>
                 </div>
+                <form class="newsletter-form">
+                    <input type="email" id="newsletter-email" name="email" placeholder="your.email@domain.com" aria-label="Your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
             </div>
         </section>
     </main>
@@ -323,11 +351,11 @@
             </div>
             <div class="footer-contact" style="display:flex;flex-wrap:wrap;justify-content:center;gap:0.25rem 1.5rem;margin-bottom:0.5rem;font-size:0.95rem;">
                 <a href="tel:+919986279053" style="display:inline-flex;align-items:center;gap:0.4rem;min-height:44px;">
-                    <svg class="site-icon" aria-hidden="true" viewBox="0 0 24 24" width="1em" height="1em" style="fill:none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    <svg class="site-icon" aria-hidden="true" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
                     +91 9986279053
                 </a>
                 <a href="mailto:a7333ji@gmail.com" style="display:inline-flex;align-items:center;gap:0.4rem;min-height:44px;">
-                    <svg class="site-icon" aria-hidden="true" viewBox="0 0 24 24" width="1em" height="1em" style="fill:none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                    <svg class="site-icon" aria-hidden="true" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
                     a7333ji@gmail.com
                 </a>
             </div>

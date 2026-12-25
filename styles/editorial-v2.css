@@ -1,0 +1,252 @@
+/* ==========================================================================
+   GURUKULAM — V2 ANTI-SLOP EDITORIAL DESIGN LAYER
+   Layers Playfair Display + Tiro Devanagari Sanskrit + hairline editorial
+   ledgers directly atop 03 — Starlight Bronze tokens (Light / Dark / System).
+   ========================================================================== */
+
+:root {
+    --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+    --font-sanskrit: 'Tiro Devanagari Sanskrit', 'Noto Serif Devanagari', Georgia, serif;
+    --surface-sanctuary: #0E0D0C;
+    --surface-sanctuary-card: #171513;
+    --ink-sanctuary: #F4EFE8;
+    --ink-sanctuary-muted: #B5ACA0;
+    --bronze-sanctuary: #D4A373;
+    --border-sanctuary: rgba(244, 239, 232, 0.12);
+    --radius-editorial: 4px;
+}
+
+/* Eyebrow rule (replaces repetitive pill soup) */
+.eyebrow-rule {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-family: var(--font-primary);
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--accent-primary);
+    line-height: 1.3;
+}
+
+.eyebrow-rule::before {
+    content: '';
+    display: inline-block;
+    width: 28px;
+    height: 1px;
+    background-color: currentColor;
+    opacity: 0.75;
+    flex-shrink: 0;
+}
+
+.eyebrow-rule.on-dark {
+    color: var(--bronze-sanctuary);
+}
+
+/* Editorial display typography helpers */
+.display-heading {
+    font-family: var(--font-display);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.08;
+    color: var(--text-primary);
+}
+
+.sanskrit-verse {
+    font-family: var(--font-sanskrit);
+    font-weight: 400;
+    line-height: 1.65;
+}
+
+/* Refined v2 buttons (minimum 44px touch target) */
+.v2-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    min-height: 46px;
+    padding: 0.8rem 1.75rem;
+    font-family: var(--font-primary);
+    font-size: 0.875rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    text-decoration: none;
+    border-radius: 9999px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, opacity 0.2s ease;
+    white-space: nowrap;
+}
+
+.v2-btn:hover {
+    transform: translateY(-2px);
+}
+
+.v2-btn-ink {
+    background-color: var(--text-primary);
+    color: var(--bg-canvas);
+}
+
+.v2-btn-ink:hover {
+    background-color: var(--accent-primary);
+    color: var(--text-on-accent);
+}
+
+.v2-btn-gold {
+    background-color: var(--bronze-sanctuary);
+    color: #111110;
+}
+
+.v2-btn-gold:hover {
+    background-color: #E2B88C;
+    color: #111110;
+}
+
+.v2-btn-outline {
+    background-color: transparent;
+    color: var(--text-primary);
+    border-color: var(--border-strong);
+}
+
+.v2-btn-outline:hover {
+    border-color: var(--accent-primary);
+    color: var(--accent-primary);
+}
+
+.v2-btn-ghost-dark {
+    background-color: transparent;
+    color: var(--ink-sanctuary);
+    border-color: rgba(244, 239, 232, 0.28);
+}
+
+.v2-btn-ghost-dark:hover {
+    border-color: var(--bronze-sanctuary);
+    color: var(--bronze-sanctuary);
+}
+
+.v2-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    min-height: 44px;
+    font-family: var(--font-primary);
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--accent-primary);
+    text-decoration: none;
+    transition: gap 0.2s ease, color 0.2s ease;
+}
+
+.v2-link:hover {
+    gap: 0.7rem;
+    color: var(--accent-hover);
+}
+
+/* Hairline Editorial Ledger Rows */
+.v2-ledger {
+    border-top: 1px solid var(--border-subtle);
+    width: 100%;
+}
+
+.v2-ledger-row {
+    display: grid;
+    grid-template-columns: 3.5rem minmax(180px, 1.1fr) minmax(0, 1.8fr) auto auto;
+    align-items: center;
+    gap: 1.5rem 2rem;
+    padding: 1.75rem 0.5rem;
+    border-bottom: 1px solid var(--border-subtle);
+    text-decoration: none;
+    color: inherit;
+    transition: background-color 0.2s ease, padding-inline 0.2s ease, border-color 0.2s ease;
+}
+
+.v2-ledger-row:hover {
+    background-color: var(--accent-soft);
+    padding-inline: 1rem;
+    border-bottom-color: var(--border-strong);
+}
+
+.v2-ledger-num {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: 1.75rem;
+    font-weight: 400;
+    color: var(--accent-primary);
+    line-height: 1;
+}
+
+.v2-ledger-title {
+    font-family: var(--font-display);
+    font-size: clamp(1.35rem, 1.1rem + 0.6vw, 1.75rem);
+    font-weight: 700;
+    color: var(--text-primary);
+    letter-spacing: -0.01em;
+    line-height: 1.2;
+}
+
+.v2-ledger-desc {
+    font-size: 0.92rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+.v2-ledger-meta {
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    white-space: nowrap;
+}
+
+.v2-ledger-arrow {
+    color: var(--accent-primary);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s ease;
+}
+
+.v2-ledger-row:hover .v2-ledger-arrow {
+    transform: translate(3px, -3px);
+}
+
+/* Tablet & Mobile stacking for ledger rows */
+@media (max-width: 960px) {
+    .v2-ledger-row {
+        grid-template-columns: 2.75rem 1fr auto;
+        gap: 0.5rem 1rem;
+        padding: 1.4rem 0.25rem;
+    }
+
+    .v2-ledger-desc {
+        grid-column: 2 / -1;
+    }
+
+    .v2-ledger-meta {
+        grid-column: 2 / -1;
+        white-space: normal;
+    }
+
+    .v2-ledger-arrow {
+        grid-column: 3;
+        grid-row: 1;
+    }
+}
+
+@media (max-width: 640px) {
+    .v2-btn {
+        width: 100%;
+    }
+}
+
+/* Reduced motion safety */
+@media (prefers-reduced-motion: reduce) {
+    .v2-btn,
+    .v2-link,
+    .v2-ledger-row,
+    .v2-ledger-arrow {
+        transition: none;
+    }
+}

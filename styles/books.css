@@ -1,184 +1,317 @@
-/* Books Page Styles - Starlight Bronze Theme */
+/* ==========================================================================
+   BOOKS & DIGITAL LIBRARY — V2 EDITORIAL ARCHIVE (STARLIGHT BRONZE)
+   ========================================================================== */
 
-.hero {
-    min-height: 35vh;
-    padding: 4rem 1rem 3rem;
-    background: var(--bg-canvas);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    position: relative;
+.library-hero {
+    padding: clamp(3rem, 5vw, 4.75rem) clamp(1.25rem, 5vw, 5rem);
+    background-color: var(--bg-canvas);
     border-bottom: 1px solid var(--border-subtle);
 }
 
-.hero-content {
-    position: relative;
-    z-index: 2;
-    max-width: 800px;
-    padding: 0 1.5rem;
+.library-hero-grid {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    gap: clamp(2rem, 5vw, 4rem);
+    align-items: center;
 }
 
-.hero h1 {
-    font-size: clamp(2rem, 4vw, 3rem);
-    margin-bottom: 0.75rem;
+.library-hero-copy {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.15rem;
+}
+
+.library-hero-copy h1 {
+    font-family: var(--font-display);
+    font-size: clamp(2.25rem, 1.5rem + 2.4vw, 3.75rem);
     font-weight: 700;
-    letter-spacing: -0.02em;
+    line-height: 1.08;
+    letter-spacing: -0.025em;
     color: var(--text-primary);
 }
 
-.hero p {
-    font-size: 1.15rem;
-    color: var(--text-secondary);
-    line-height: 1.6;
+.library-invocation {
+    font-family: var(--font-sanskrit);
+    font-size: clamp(1.2rem, 1rem + 0.6vw, 1.5rem);
+    color: var(--accent-primary);
 }
 
-/* Library Section */
-.library-section {
-    padding: 4rem 5%;
-    background: var(--bg-canvas);
+.library-hero-copy p {
+    font-size: 0.98rem;
+    line-height: 1.72;
+    color: var(--text-secondary);
+    max-width: 34rem;
+}
+
+.library-hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem 1.5rem;
+    padding-top: 0.25rem;
+}
+
+.library-hero-art {
+    border-radius: var(--radius-editorial);
+    overflow: hidden;
+    aspect-ratio: 1080 / 610;
+    background-color: var(--surface-sanctuary);
+    border: 1px solid var(--border-subtle);
+}
+
+.library-hero-art img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* ---- 7-Kanda Editorial Index Table ---- */
+.kanda-index-section {
+    background-color: var(--bg-surface);
+    border-bottom: 1px solid var(--border-subtle);
+    padding: clamp(3.5rem, 6vw, 5rem) clamp(1.25rem, 5vw, 5rem);
+}
+
+.kanda-index-inner {
     max-width: 1280px;
     margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.kanda-index-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.kanda-index-head h2 {
+    font-family: var(--font-display);
+    font-size: clamp(1.85rem, 1.3rem + 1.5vw, 2.5rem);
+    font-weight: 700;
+    color: var(--text-primary);
+    letter-spacing: -0.02em;
+}
+
+.kanda-table {
+    border-top: 1px solid var(--border-subtle);
+}
+
+.kanda-row {
+    display: grid;
+    grid-template-columns: 3rem minmax(150px, 1fr) minmax(0, 1.6fr) auto auto;
+    align-items: center;
+    gap: 0.75rem 2rem;
+    padding: 1.15rem 0.5rem;
+    border-bottom: 1px solid var(--border-subtle);
+    text-decoration: none;
+    color: inherit;
+    transition: background-color 0.2s ease, padding-inline 0.2s ease;
+}
+
+.kanda-row:hover {
+    background-color: var(--accent-soft);
+    padding-inline: 1rem;
+}
+
+.kanda-roman {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: 1.25rem;
+    color: var(--accent-primary);
+}
+
+.kanda-dev {
+    font-family: var(--font-sanskrit);
+    font-size: 1.3rem;
+    color: var(--text-primary);
+}
+
+.kanda-en {
+    font-size: 0.94rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+}
+
+.kanda-count {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    white-space: nowrap;
+}
+
+.kanda-cta {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--accent-primary);
+    white-space: nowrap;
+}
+
+/* ---- Shlok Mala Split & Monographs ---- */
+.library-section {
+    padding: clamp(3.5rem, 6vw, 5.5rem) clamp(1.25rem, 5vw, 5rem);
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 3.5rem;
+}
+
+.mala-split {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+
+.mala-card {
+    padding: clamp(1.75rem, 3vw, 2.5rem);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-editorial);
+    background-color: var(--bg-surface);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.9rem;
+    transition: border-color 0.2s ease;
+}
+
+.mala-card:hover {
+    border-color: var(--accent-primary);
+}
+
+.mala-card-title {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.mala-card h3 {
+    font-family: var(--font-display);
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.mala-card .mala-sk {
+    font-family: var(--font-sanskrit);
+    font-size: 1.35rem;
+    color: var(--accent-primary);
+}
+
+.mala-card p {
+    font-size: 0.94rem;
+    line-height: 1.68;
+    color: var(--text-secondary);
+    flex: 1;
+}
+
+.monographs-head {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
 }
 
 .section-title {
-    font-size: 2.25rem;
+    font-family: var(--font-display);
+    font-size: clamp(1.8rem, 1.3rem + 1.4vw, 2.35rem);
     font-weight: 700;
-    text-align: center;
-    margin-bottom: 0.75rem;
     color: var(--text-primary);
     letter-spacing: -0.02em;
-}
-
-.section-desc {
-    text-align: center;
-    max-width: 700px;
-    margin: 0 auto 3rem;
-    color: var(--text-secondary);
-    font-size: 1.05rem;
-    line-height: 1.6;
-    opacity: 1;
 }
 
 .book-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-    gap: 2rem;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 1.25rem;
 }
 
 .book-card {
+    padding: 1.5rem;
     background-color: var(--bg-surface);
-    border-radius: var(--radius-lg, 16px);
-    overflow: hidden;
-    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-    box-shadow: var(--shadow-sm);
     border: 1px solid var(--border-subtle);
-    position: relative;
-    height: 100%;
+    border-radius: var(--radius-editorial);
     display: flex;
     flex-direction: column;
+    gap: 0.75rem;
+    transition: border-color 0.2s ease, transform 0.2s ease;
 }
 
 .book-card:hover {
-    transform: translateY(-4px);
-    box-shadow: var(--shadow-md);
-    border-color: var(--border-medium);
+    border-color: var(--border-strong);
+    transform: translateY(-2px);
 }
 
-.book-cover {
-    height: 160px;
-    background: var(--bg-subtle);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-size: 3rem;
-    color: var(--accent-primary);
-    border-bottom: 1px solid var(--border-subtle);
-    transition: background-color 0.25s ease, color 0.25s ease;
-}
-
-.book-card:hover .book-cover {
-    background: var(--border-subtle);
-}
-
-.book-info {
-    padding: 1.5rem;
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-}
-
-.book-info h3 {
-    font-size: 1.25rem;
+.book-format {
+    font-size: 0.65rem;
     font-weight: 600;
-    margin-bottom: 0.5rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent-primary);
+}
+
+.book-card h3 {
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    font-weight: 700;
+    line-height: 1.3;
     color: var(--text-primary);
 }
 
-.book-info p {
+.book-card p {
+    font-size: 0.88rem;
+    line-height: 1.55;
     color: var(--text-secondary);
-    font-size: 0.95rem;
-    line-height: 1.5;
-    margin-bottom: 1.5rem;
     flex: 1;
-    opacity: 1;
 }
 
 .book-btn {
     display: inline-flex;
     align-items: center;
-    justify-content: center;
+    gap: 0.4rem;
     min-height: 44px;
-    padding: 0.65rem 1.5rem;
-    background: var(--accent-primary);
-    color: var(--text-on-accent);
-    text-decoration: none;
-    border-radius: 9999px;
+    font-size: 0.85rem;
     font-weight: 600;
-    font-size: 0.95rem;
-    text-align: center;
-    transition: transform 0.2s ease, opacity 0.2s ease;
-    border: none;
-    cursor: pointer;
+    color: var(--accent-primary);
+    text-decoration: none;
 }
 
 .book-btn:hover {
-    transform: translateY(-2px);
-    opacity: 0.92;
-    color: var(--text-on-accent);
+    color: var(--accent-hover);
 }
 
-/* Ramayana Content Section */
-.ramayana-content {
-    max-width: 800px;
-    margin: 3rem auto 5rem;
-    padding: 2rem;
-    background-color: var(--bg-surface);
-    border-radius: var(--radius-lg, 16px);
-    box-shadow: var(--shadow-sm);
-    border: 1px solid var(--border-subtle);
-    color: var(--text-primary);
+@media (max-width: 1024px) {
+    .library-hero-grid,
+    .mala-split {
+        grid-template-columns: 1fr;
+    }
 }
 
-.ramayana-content h3 {
-    font-size: 1.6rem;
-    margin-bottom: 1rem;
-    color: var(--accent-primary);
-    font-weight: 600;
-}
-
-.ramayana-content p {
-    line-height: 1.8;
-    color: var(--text-secondary);
-}
-
-@media (max-width: 768px) {
-    .library-section {
-        padding: 3rem 1rem;
+@media (max-width: 760px) {
+    .kanda-row {
+        grid-template-columns: 2.5rem 1fr auto;
+        gap: 0.35rem 1rem;
     }
 
-    .book-grid {
-        grid-template-columns: 1fr;
-        gap: 1.5rem;
+    .kanda-en {
+        grid-column: 2 / -1;
+    }
+
+    .kanda-count {
+        grid-column: 2 / -1;
+    }
+
+    .kanda-cta {
+        grid-column: 3;
+        grid-row: 1;
     }
 }

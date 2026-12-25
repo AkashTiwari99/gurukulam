@@ -1,136 +1,79 @@
-/* Programs Section - Starlight Bronze Theme */
+/* ==========================================================================
+   PROGRAMS PAGE — V2 EDITORIAL PROSPECTUS LEDGER (STARLIGHT BRONZE)
+   ========================================================================== */
+
 .programs {
-    padding: 60px 0 80px;
+    padding: clamp(3.5rem, 6vw, 5.5rem) clamp(1.25rem, 5vw, 5rem) clamp(4.5rem, 7vw, 6.5rem);
     background-color: var(--bg-canvas);
     color: var(--text-primary);
 }
 
 .programs .container {
-    max-width: 1200px;
+    max-width: 1280px;
     margin: 0 auto;
-    padding: 0 20px;
+    padding: 0;
 }
 
+.programs-hero {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.15rem;
+    padding-bottom: clamp(2.5rem, 4vw, 3.5rem);
+}
+
+.programs-hero h1,
 .programs h2 {
-    font-size: 2.5rem;
-    color: var(--text-primary);
-    margin-bottom: 15px;
-    text-align: center;
+    font-family: var(--font-display);
+    font-size: clamp(2.25rem, 1.5rem + 2.4vw, 3.75rem);
     font-weight: 700;
-    letter-spacing: -0.02em;
+    letter-spacing: -0.025em;
+    line-height: 1.08;
+    color: var(--text-primary);
+    text-align: left;
+    margin: 0;
 }
 
 .section-description {
-    text-align: center;
+    max-width: 44rem;
+    font-size: clamp(0.98rem, 0.9rem + 0.3vw, 1.08rem);
+    line-height: 1.72;
     color: var(--text-secondary);
-    max-width: 700px;
-    margin: 0 auto 40px;
-    font-size: 1.1rem;
-    line-height: 1.6;
+    text-align: left;
+    margin: 0;
 }
 
-.programs-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-    gap: 30px;
-    margin-top: 30px;
+.programs-ledger-wrap {
+    border-bottom: 1px solid var(--border-subtle);
 }
 
-.program-card {
-    background: var(--bg-surface);
-    border: 1px solid var(--border-subtle);
-    border-radius: var(--radius-lg, 16px);
-    padding: 32px 28px;
-    box-shadow: var(--shadow-sm);
-    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+.programs-cta-bar {
+    margin-top: clamp(3rem, 5vw, 4rem);
+    padding: clamp(2rem, 3.5vw, 2.75rem);
+    background-color: var(--surface-sanctuary);
+    color: var(--ink-sanctuary);
+    border-radius: var(--radius-editorial);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.programs-cta-copy {
     display: flex;
     flex-direction: column;
-    height: 100%;
+    gap: 0.45rem;
 }
 
-.program-card:hover {
-    transform: translateY(-4px);
-    box-shadow: var(--shadow-md);
-    border-color: var(--border-medium);
+.programs-cta-copy h2 {
+    font-family: var(--font-display);
+    font-size: clamp(1.45rem, 1.2rem + 1vw, 2rem);
+    color: var(--ink-sanctuary);
 }
 
-.card-icon {
-    font-size: 2rem;
-    color: var(--accent-primary);
-    margin-bottom: 20px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 54px;
-    height: 54px;
-    border-radius: 12px;
-    background: var(--bg-subtle);
-    border: 1px solid var(--border-subtle);
-}
-
-.program-card h3 {
-    font-size: 1.4rem;
-    color: var(--text-primary);
-    margin-bottom: 12px;
-    font-weight: 600;
-}
-
-.program-card p {
-    color: var(--text-secondary);
-    line-height: 1.6;
-    margin-bottom: 25px;
-    flex-grow: 1;
-    font-size: 0.95rem;
-}
-
-.button {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 44px;
-    padding: 10px 24px;
-    background: var(--accent-primary);
-    color: var(--text-on-accent);
-    text-decoration: none;
-    border-radius: 9999px;
-    font-weight: 600;
-    font-size: 0.95rem;
-    transition: transform 0.2s ease, opacity 0.2s ease;
-    border: none;
-    text-align: center;
-    align-self: flex-start;
-    cursor: pointer;
-}
-
-.button:hover {
-    transform: translateY(-2px);
-    opacity: 0.92;
-    color: var(--text-on-accent);
-}
-
-/* Responsive adjustments */
-@media (max-width: 992px) {
-    .programs-grid {
-        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-    }
-}
-
-@media (max-width: 768px) {
-    .programs {
-        padding: 40px 0 60px;
-    }
-
-    .programs h2 {
-        font-size: 2rem;
-    }
-
-    .program-card {
-        padding: 24px;
-    }
-}
-
-@media (max-width: 576px) {
-    .programs-grid {
-        grid-template-columns: 1fr;
-    }
+.programs-cta-copy p {
+    font-size: 0.92rem;
+    color: var(--ink-sanctuary-muted);
+    max-width: 34rem;
 }
