@@ -12,6 +12,7 @@
     (function(){try{var s=localStorage.getItem("theme");var m=(s==="light"||s==="dark"||s==="system")?s:"system";var d=m==="dark"||(m==="system"&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches);var t=d?"dark":"light";var el=document.documentElement;el.setAttribute("data-theme",t);el.setAttribute("data-theme-mode",m);el.style.colorScheme=t;}catch(e){try{var d=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;var t=d?"dark":"light";var el=document.documentElement;el.setAttribute("data-theme",t);el.setAttribute("data-theme-mode","system");el.style.colorScheme=t;}catch(_){}}})();
     </script>
 
+    <link rel="preload" as="image" href="images/fire_2_opt.webp" imagesrcset="images/fire_2_opt-480.webp 480w, images/fire_2_opt.webp 1000w" imagesizes="(max-width: 1024px) 100vw, 48vw" fetchpriority="high">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&family=Poppins:wght@400;500;600;700&family=Tiro+Devanagari+Sanskrit&display=swap" rel="stylesheet">
@@ -329,7 +330,7 @@
                     <p>Receive updates on new scripture releases, essays, and Shlok Mala audio editions.</p>
                 </div>
                 <form class="newsletter-form">
-                    <input type="email" id="newsletter-email" name="email" placeholder="your.email@domain.com" aria-label="Your email address" required>
+                    <input type="email" id="newsletter-email" name="email" autocomplete="email" placeholder="your.email@domain.com" aria-label="Your email address" required>
                     <button type="submit">Subscribe</button>
                 </form>
             </div>

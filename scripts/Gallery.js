@@ -110,7 +110,7 @@ function renderGallery(items) {
             img.height = item.height || 300;
             if (index === 0) {
                 img.fetchPriority = "high";
-            } else {
+            } else if (index >= 6) {
                 img.loading = "lazy";
             }
             img.decoding = "async";

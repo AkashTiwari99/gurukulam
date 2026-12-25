@@ -636,19 +636,14 @@ class MainApp {
 
         if (!navbar || !hamburger) return;
 
-        // Ensure clickable backdrop exists inside .header (same stacking context as .navbar)
+        // Place backdrop on document.body so header backdrop-filter never clips it to header height
         let backdrop = document.getElementById('navBackdrop');
         if (!backdrop) {
             backdrop = document.createElement('div');
             backdrop.id = 'navBackdrop';
             backdrop.className = 'nav-backdrop';
             backdrop.setAttribute('aria-hidden', 'true');
-            const header = navbar.closest('.header') || document.querySelector('.header');
-            if (header) {
-                header.insertBefore(backdrop, header.firstChild);
-            } else {
-                document.body.appendChild(backdrop);
-            }
+            document.body.appendChild(backdrop);
         }
 
         // Set initial aria-expanded

@@ -618,7 +618,9 @@ img {
     top: 0;
     left: 0;
     z-index: 1000;
-    height: 80px;
+    min-height: 76px;
+    height: auto;
+    padding: 6px 0;
     transition: all var(--transition-med);
     background-color: var(--bg-glass);
     backdrop-filter: saturate(180%) blur(20px);
@@ -630,7 +632,9 @@ img {
 }
 
 .header.scrolled {
-    height: 64px;
+    min-height: 64px;
+    height: auto;
+    padding: 4px 0;
     box-shadow: var(--shadow-md);
     border-bottom-color: var(--border-strong);
 }
@@ -643,22 +647,25 @@ img {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 1.25rem;
 }
 
 /* Logo Styles */
 .logo {
     display: flex;
     align-items: center;
-    gap: var(--space-sm);
+    gap: 0.65rem;
     text-decoration: none;
     position: relative;
     z-index: 1000;
     min-height: 44px;
+    flex-shrink: 0;
 }
 
 .logo-circle {
-    width: 45px;
-    height: 45px;
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
     background: var(--gradient-primary);
     border-radius: var(--border-radius-circle);
     display: flex;
@@ -675,27 +682,31 @@ img {
 .logo-circle span {
     color: var(--white);
     font-weight: 700;
-    font-size: 14px;
-    letter-spacing: 1px;
+    font-size: 10px;
+    letter-spacing: 0.08em;
+    line-height: 1;
 }
 
 .logo-text {
     display: flex;
     flex-direction: column;
+    white-space: nowrap;
 }
 
 .logo-main {
-    font-size: 1.4rem;
+    font-size: 1.35rem;
     font-weight: 700;
     color: var(--text-primary);
-    line-height: 1.1;
-    letter-spacing: -0.5px;
+    line-height: 1.15;
+    letter-spacing: -0.4px;
 }
 
 .logo-tagline {
-    font-size: 0.7rem;
+    font-size: 0.68rem;
     color: var(--text-secondary);
     font-weight: 500;
+    line-height: 1.2;
+    white-space: nowrap;
 }
 
 /* Navigation */
@@ -703,14 +714,15 @@ img {
     display: flex;
     align-items: center;
     margin-left: auto;
-    margin-right: 1.25rem;
+    margin-right: 0;
+    min-width: 0;
 }
 
 .nav-list {
     display: flex;
     list-style: none;
     align-items: center;
-    gap: 20px;
+    gap: 6px;
     margin: 0;
     padding: 0;
 }
@@ -722,14 +734,15 @@ img {
 .nav-list li a {
     color: var(--text-secondary);
     font-weight: 500;
-    font-size: 0.95rem;
-    padding: 8px 12px;
+    font-size: 0.9rem;
+    padding: 8px 10px;
     min-height: 44px;
     border-radius: var(--border-radius-small);
     transition: all var(--transition-fast);
     position: relative;
     display: inline-flex;
     align-items: center;
+    white-space: nowrap;
 }
 
 .nav-list li a i,
@@ -987,6 +1000,17 @@ img {
     flex-shrink: 0;
 }
 
+@media (max-width: 1280px) {
+    .theme-switcher .theme-btn {
+        padding: 6px 8px;
+        min-height: 36px;
+        min-width: 36px;
+    }
+    .theme-switcher .theme-btn-text {
+        display: none;
+    }
+}
+
 @media (max-width: 640px) {
     .theme-switcher .theme-btn {
         padding: 6px 8px;
@@ -1077,12 +1101,13 @@ img {
     }
 
     .logo-circle {
-        width: 40px;
-        height: 40px;
+        width: 38px;
+        height: 38px;
     }
 
     .logo-circle span {
-        font-size: 12px;
+        font-size: 9px;
+        letter-spacing: 0.06em;
     }
 
     body {
@@ -1150,7 +1175,7 @@ img {
     }
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1120px) {
     .header {
         background-color: var(--bg-glass);
         backdrop-filter: saturate(180%) blur(20px);
@@ -1173,6 +1198,7 @@ img {
     }
 
     .navbar {
+        display: none;
         position: fixed;
         top: 0;
         right: 0;
@@ -1186,8 +1212,7 @@ img {
         box-shadow: none;
         flex-direction: column;
         align-items: flex-start;
-        transform: translateX(105%);
-        transition: transform var(--transition-med), visibility var(--transition-med), box-shadow var(--transition-med);
+        transform: translateX(0);
         overflow-y: auto;
         overflow-x: hidden;
         z-index: 1200;
@@ -1242,10 +1267,11 @@ img {
 
     .nav-list li a,
     .nav-list li button {
-        padding: 10px 8px;
+        padding: 10px 12px !important;
         font-size: 1.05rem;
         width: 100%;
         min-height: 44px;
+        text-align: left;
         justify-content: space-between;
         border-bottom: 1px solid var(--border-subtle);
         color: var(--text-primary);
@@ -1276,7 +1302,11 @@ img {
 
 @media (max-width: 480px) {
     .logo-main {
-        font-size: 1.2rem;
+        font-size: 1.15rem;
+    }
+
+    .logo-tagline {
+        display: none;
     }
 
     .hero-title {
@@ -1285,7 +1315,8 @@ img {
     }
 
     .header-container {
-        padding: 0 var(--space-sm);
+        padding: 0 0.75rem;
+        gap: 0.5rem;
     }
 
     .container {
